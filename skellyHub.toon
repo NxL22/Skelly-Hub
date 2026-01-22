@@ -1,0 +1,173 @@
+app
+  name            Skelly Hub
+  pet             Skelly
+  type            imaging_case_repository
+  publish_mode    automatic
+  focus           backend_first
+
+stack
+  runtime         node
+  framework       express
+  database        postgres
+  orm             sequelize
+  auth            jwt
+  password_hash   bcrypt
+
+roles
+  USER
+  ADMIN
+
+membership
+  plans
+    FREE
+      price_usd           0
+      max_images          9
+      max_videos          1
+      max_video_minutes   25
+      pro_filters         false
+      creator_metrics     false
+      verified_badge      false
+
+    VERIFIED_ANNUAL
+      price_usd           2
+      billing             annual
+      max_images          30
+      max_videos          1
+      max_video_minutes   60
+      pro_filters         true
+      creator_metrics     true
+      verified_badge      true
+
+catalog
+  home_mode       catalog
+  sort
+    recent
+    most_liked
+    most_saved
+
+  filters
+    FREE
+      study_type
+
+    VERIFIED
+      study_type
+      sex
+      age_group
+      verified_only
+
+  study_type
+    XRAY
+    CT
+    MRI
+    US
+    MG
+    NM
+    FLUORO
+
+  sex
+    F
+    M
+    X
+
+  age_group
+    PEDS
+    ADULT
+    GER
+
+cases
+  structure
+    title
+    study_type
+    sex
+    age_group
+    history
+    findings
+    diagnosis
+    discussion
+    references
+
+  assets
+    IMAGE
+    VIDEO
+
+engagement
+  actions
+    like
+    save
+    reveal_dx
+
+moderation
+  admin_actions
+    ban_user
+    hide_case
+    unhide_case
+
+analytics
+  creator_metrics
+    views
+    likes
+    saves
+    reveal_dx
+
+  admin_rates_view
+    top_cases_by_views
+    top_cases_by_likes
+    top_creators_by_views
+
+database
+  tables
+    users
+      id
+      email
+      password_hash
+      role
+      is_banned
+
+    professional_profiles
+      id
+      user_id
+      country_id
+      display_name
+
+    membership_plans
+      id
+      code
+
+    user_memberships
+      id
+      user_id
+      plan_id
+      starts_at
+      ends_at
+
+    cases
+      id
+      author_user_id
+      study_type
+      sex
+      age_group
+      is_hidden
+
+    case_assets
+      id
+      case_id
+      type
+      url
+      duration_seconds
+
+    case_likes
+      id
+      case_id
+      user_id
+
+    case_saves
+      id
+      case_id
+      user_id
+
+    case_events
+      id
+      case_id
+      user_id
+      event_type
+      created_at

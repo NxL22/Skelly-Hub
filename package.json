@@ -1,0 +1,19 @@
+{
+  "name": "skelly-hub",
+  "private": true,
+  "version": "0.0.0",
+  "description": "Backend (Express) for Skelly Hub",
+  "type": "module",
+  "scripts": {
+    "dev": "node --watch main.js",
+    "start": "node main.js"
+  },
+  "dependencies": {
+    "bcrypt": "^6.0.0",
+    "cors": "^2.8.5",
+    "dotenv": "^17.2.3",
+    "express": "^5.2.1",
+    "pg": "^8.17.1",
+    "sequelize": "^6.37.7"
+  }
+}

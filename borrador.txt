@@ -1,0 +1,18 @@
+// ┌─────────────────────────────────────────────────────────────────────────────┐
+// │ RELACIONES FUTURAS (aún no implementadas)                                   │
+// ├─────────────────────────────────────────────────────────────────────────────┤
+// │ User 1 ──── N  UserMembership  (planes FREE / VERIFIED_ANNUAL)              │
+// │ User 1 ──── N  Case            (casos clínicos que sube)                    │
+// │ User 1 ──── N  CaseLike        (likes que da)                               │
+// │ User 1 ──── N  CaseSave        (casos que guarda)                           │
+// │ User N ──── 1  Country         (país del perfil profesional)                │
+// └─────────────────────────────────────────────────────────────────────────────┘
+// =============================================================================
+
+
+Integrar jwt 
+y middlewares 
+hacer crud de user 
+hacer login 
+crear dos token el token y el refresh token token con el RELACIONES
+hacer servicio de auth

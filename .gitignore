@@ -1,0 +1,102 @@
+# =====================
+# Dependencies
+# =====================
+node_modules/
+back/node_modules/
+
+# =====================
+# Logs
+# =====================
+logs/
+back/logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# =====================
+# Build outputs (backend)
+# =====================
+dist/
+build/
+back/dist/
+back/build/
+
+# =====================
+# Environment files (never commit secrets)
+# =====================
+.env
+.env.*
+.env.local
+.env.*.local
+.env.test
+.env.production
+
+# Permite versionar plantillas de entorno (sin secretos)
+!.env.example
+!.env.sample
+!.env.template
+!.env.dist
+
+# =====================
+# Local notes / scratch
+# =====================
+/text.txt
+*.local
+
+# =====================
+# Editor / IDE
+# =====================
+.vscode/*
+!.vscode/extensions.json
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# =====================
+# OS files
+# =====================
+.DS_Store
+Thumbs.db
+
+# =====================
+# Coverage
+# =====================
+coverage/
+back/coverage/
+*.lcov
+.nyc_output/
+back/.nyc_output/
+
+# =====================
+# Tool caches
+# =====================
+.npm/
+back/.npm/
+.eslintcache
+.node_repl_history
+
+# =====================
+# Runtime / temp
+# =====================
+pids/
+*.pid
+*.seed
+*.pid.lock
+lib-cov/
+.grunt/
+bower_components/
+.tern-port
+.sftp-config.json
+.sftp.json
+
+# =====================
+# Hosting metadata (local)
+# =====================
+.vercel/
+.railway/
